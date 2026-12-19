@@ -1,0 +1,37 @@
+{
+ "feeds": {
+  "kev": {
+   "ok": true,
+   "updated": "2026-12-19T13:23:45Z",
+   "count": 1861
+  },
+  "nvd": {
+   "ok": true,
+   "updated": "2026-12-19T13:25:09Z",
+   "count": 21381
+  },
+  "urlhaus": {
+   "ok": false,
+   "updated": "2026-10-21T02:02:22Z",
+   "count": 33674,
+   "error": "HTTPError: HTTP Error 410: Gone",
+   "tried": "2026-12-19T13:25:09Z"
+  },
+  "feodo": {
+   "ok": true,
+   "updated": "2026-12-19T13:25:09Z",
+   "count": 5
+  },
+  "ransomware": {
+   "ok": true,
+   "updated": "2026-12-19T13:25:10Z",
+   "count": 100
+  },
+  "news": {
+   "ok": true,
+   "updated": "2026-12-19T13:25:14Z",
+   "count": 75
+  }
+ },
+ "updated": "2026-12-19T13:25:14Z"
+}
